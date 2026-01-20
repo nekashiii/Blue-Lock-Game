@@ -1,0 +1,273 @@
+body {
+  background-color: #181818;
+  color: #fff;
+  font-family: "Chalet", Arial, sans-serif;
+  overflow-x: hidden;
+}
+.cabecalho {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  background: rgba(0,0,0,0.85);
+  backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 80px;
+  .cabecalho {
+ .cabecalho {
+  border-bottom: none
+}
+
+}
+
+  z-index: 1000;
+}
+
+.cabecalho .logo {
+  display: flex;
+  gap: 15px;
+  margin-left: -9%;
+}
+
+.cabecalho .menu {
+  display: flex;
+  gap: 30px;
+}
+
+.cabecalho .menu li a {
+  padding: 20px;
+  color: #e8e8e8;
+  font-weight: bold;
+  font-size: 15px;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+.cabecalho .menu li a:hover {
+  border-bottom: 2px solid #fff;
+  color: #fff;
+}
+
+
+.home {
+  display: flex;
+  position: relative;
+  min-height: calc(100vh - 80px);
+}
+
+.home::after {
+  content: "";
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(180deg, rgba(0,0,0,0.6), rgba(0,0,0,0.9));
+}
+
+.home .imagem-de-fundo {
+  width: 100%;
+  object-fit: cover;
+}
+
+.home .informacoes {
+  position: absolute;
+  z-index: 1;
+  min-height: calc(100vh - 80px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 24px;
+  padding: 80px 80px 80px 170px;
+  max-width: 780px;
+}
+
+.home .informacoes img {
+  max-width: 150px;
+}
+
+.home .informacoes .titulo {
+  font-family: "ChaletComprime", Arial, sans-serif;
+  font-size: 48px;
+  color: #fff;
+}
+
+.home .informacoes .texto {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #ddd;
+}
+
+.btn-comprar {
+  background: linear-gradient(135deg, #3a3a3a, #555);
+  color: #fff;
+  border: none;
+  border-radius: 40px;
+  font-family: "ChaletComprime", Arial, sans-serif;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 12px 28px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: fit-content;
+}
+
+.btn-comprar:hover {
+  background: #666;
+  transform: scale(1.05);
+  box-shadow: 0 0 12px rgba(0,0,0,0.6);
+}
+
+
+.btn-plataforma {
+  background-color: #333;
+  color: #fff;
+  border: none;
+  border-radius: 40px;
+  font-family: "ChaletComprime", Arial, sans-serif;
+  font-size: 18px;
+  text-align: center;
+  padding: 12px 28px;
+  text-transform: uppercase;
+  width: 100%;
+  cursor: pointer;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.btn-plataforma:hover {
+  background-color: #444;
+  transform: scale(1.05);
+}
+
+
+.compre-ja {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  padding: 120px 60px 60px;
+  align-items: center;
+}
+
+.compre-ja .titulo {
+  font-family: "ChaletComprime", Arial, sans-serif;
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: #fff;
+}
+
+.compre-ja .cartao {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(180deg, #0a0a0a, #1a1a1a);
+  width: 50%;
+  border-radius: 10px;
+  padding: 60px;
+  gap: 30px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+  border: 1px solid #2a2a2a;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.compre-ja .cartao:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+}
+
+.compre-ja .informacoes {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.compre-ja .informacoes h3 {
+  font-family: "ChaletComprime", Arial, sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.compre-ja .informacoes p {
+  color: #e8e8e8;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.capa-do-jogo {
+  height: 280px;
+  width: 250px;
+  border-radius: 10px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.5);
+}
+
+.compre-ja .btn-plataforma .plataformas {
+  margin-top: 10px;
+  flex-direction: column;
+  gap: 15px;
+  transition: max-height 0.5s ease, opacity 0.5s ease;
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+}
+
+.compre-ja .btn-plataforma .plataformas.ativo {
+  display: flex;
+  max-height: 500px;
+  opacity: 1;
+}
+
+.compre-ja .btn-plataforma .plataformas li {
+  background-color: #1f1f1f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.compre-ja .btn-plataforma .plataformas li img {
+  height: 24px;
+}
+
+.compre-ja .btn-plataforma .plataformas li:nth-child(1) {
+  border: 1px solid #00439c;
+}
+.compre-ja .btn-plataforma .plataformas li:nth-child(1):hover {
+  background-color: #00439c;
+}
+
+.compre-ja .btn-plataforma .plataformas li:nth-child(2) {
+  border: 1px solid #387a26;
+}
+.compre-ja .btn-plataforma .plataformas li:nth-child(2):hover {
+  background-color: #387a26;
+}
+
+.compre-ja .btn-plataforma .plataformas li:nth-child(3) {
+  border: 1px solid #00439c;
+}
+.compre-ja .btn-plataforma .plataformas li:nth-child(3):hover {
+  background-color: #00439c;
+}
+
+.compre-ja .btn-plataforma .plataformas li:nth-child(4) {
+  border: 1px solid #387a26;
+}
+.compre-ja .btn-plataforma .plataformas li:nth-child(4):hover {
+  background-color: #387a26;
+}
+
+.compre-ja .btn-plataforma .plataformas li:nth-child(5) {
+  border: 1px solid #fcaf17;
+}
+.compre-ja .btn-plataforma .plataformas li:nth-child(5):hover {
+  background-color: #fcaf17;
+}
